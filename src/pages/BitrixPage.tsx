@@ -1,3 +1,4 @@
+import React from 'react';
 import { motion } from 'motion/react';
 import { ArrowRight, CheckCircle2, Users, Target, MessageSquare, LayoutTemplate, Shield, Zap } from 'lucide-react';
 import { Navbar } from '../components/Navbar';

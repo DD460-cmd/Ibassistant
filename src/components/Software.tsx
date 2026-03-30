@@ -1,3 +1,4 @@
+import React from 'react';
 import { motion } from 'motion/react';
 import { Check } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -39,7 +40,7 @@ export function Software() {
               </ul>
             </div>
             
-            <Link to="/rosta" className="relative z-10 w-full glowing-btn mt-auto">
+            <Link to="/rosta" className="relative z-10 w-full glowing-btn mt-auto" style={{ '--glow-color': '#ffc107' } as React.CSSProperties}>
               Подробнее о Rosta
             </Link>
           </div>
@@ -69,7 +70,7 @@ export function Software() {
               </ul>
             </div>
             
-            <Link to="/iiko" className="relative z-10 w-full glowing-btn mt-auto">
+            <Link to="/iiko" className="relative z-10 w-full glowing-btn mt-auto" style={{ '--glow-color': '#ff3377' } as React.CSSProperties}>
               Подробнее о iiko
             </Link>
           </div>
@@ -81,7 +82,7 @@ export function Software() {
             <div className="absolute top-0 right-0 w-64 h-64 bg-bitrix-500/10 rounded-full blur-3xl -mr-20 -mt-20 transition-transform duration-700" />
             
             <div className="relative z-10 flex-grow">
-              <h3 className="text-3xl font-bold text-white mb-2">Битрикс24</h3>
+              <h3 className="text-3xl font-bold text-white mb-2">Bitrix24</h3>
               <p className="text-bitrix-400 font-medium mb-6">Для бизнеса и команд</p>
               <p className="text-slate-300 mb-8 leading-relaxed">
                 Комплексное решение для управления бизнесом: CRM, задачи, проекты, контакт-центр и корпоративный портал в одном месте.

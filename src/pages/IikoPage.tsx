@@ -100,7 +100,7 @@ export function IikoPage() {
                     <a
                       href="#pricing"
                       className="glowing-btn"
-                      style={{ '--glow-color': 'var(--color-iiko-600)' } as React.CSSProperties}
+                      style={{ '--glow-color': '#ff3377' } as React.CSSProperties}
                     >
                       Подключить iiko
                       <ArrowRight className="w-5 h-5" />
@@ -207,7 +207,7 @@ export function IikoPage() {
                       </li>
                     ))}
                   </ul>
-                  <button className="w-full glowing-btn" style={{ '--glow-color': 'var(--color-iiko-600)' } as React.CSSProperties}>
+                  <button className="w-full glowing-btn" style={{ '--glow-color': '#ff3377' } as React.CSSProperties}>
                     Выбрать тариф
                   </button>
                 </div>
@@ -227,7 +227,7 @@ export function IikoPage() {
                       </li>
                     ))}
                   </ul>
-                  <button className="w-full glowing-btn" style={{ '--glow-color': 'var(--color-iiko-600)' } as React.CSSProperties}>
+                  <button className="w-full glowing-btn" style={{ '--glow-color': '#ff3377' } as React.CSSProperties}>
                     Выбрать тариф
                   </button>
                 </div>
@@ -244,7 +244,7 @@ export function IikoPage() {
                       </li>
                     ))}
                   </ul>
-                  <button className="w-full glowing-btn" style={{ '--glow-color': 'var(--color-iiko-600)' } as React.CSSProperties}>
+                  <button className="w-full glowing-btn" style={{ '--glow-color': '#ff3377' } as React.CSSProperties}>
                     Выбрать тариф
                   </button>
                 </div>

@@ -106,7 +106,7 @@ export function RostaPage() {
                     <a
                       href="#pricing"
                       className="glowing-btn"
-                      style={{ '--glow-color': 'var(--color-rosta-500)' } as React.CSSProperties}
+                      style={{ '--glow-color': '#ffc107' } as React.CSSProperties}
                     >
                       Попробовать бесплатно
                       <ArrowRight className="w-5 h-5" />
@@ -223,7 +223,7 @@ export function RostaPage() {
                       </li>
                     ))}
                   </ul>
-                  <button className="w-full glowing-btn" style={{ '--glow-color': 'var(--color-rosta-500)' } as React.CSSProperties}>
+                  <button className="w-full glowing-btn" style={{ '--glow-color': '#ffc107' } as React.CSSProperties}>
                     Попробовать бесплатно
                   </button>
                 </div>
@@ -243,7 +243,7 @@ export function RostaPage() {
                       </li>
                     ))}
                   </ul>
-                  <button className="w-full glowing-btn" style={{ '--glow-color': 'var(--color-rosta-500)' } as React.CSSProperties}>
+                  <button className="w-full glowing-btn" style={{ '--glow-color': '#ffc107' } as React.CSSProperties}>
                     Попробовать бесплатно
                   </button>
                 </div>
@@ -260,7 +260,7 @@ export function RostaPage() {
                       </li>
                     ))}
                   </ul>
-                  <button className="w-full glowing-btn" style={{ '--glow-color': 'var(--color-rosta-500)' } as React.CSSProperties}>
+                  <button className="w-full glowing-btn" style={{ '--glow-color': '#ffc107' } as React.CSSProperties}>
                     Попробовать бесплатно
                   </button>
                 </div>
